@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ecomaster": {
+      "type": "streamable-http",
+      "url": "https://lgidjckmetfwchuublzr.supabase.co/functions/v1/restaurant-mcp/mcp"
+    }
+  }
+}

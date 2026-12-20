@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ecomaster": {
+      "type": "http",
+      "url": "https://lgidjckmetfwchuublzr.supabase.co/functions/v1/restaurant-mcp/mcp"
+    }
+  }
+}

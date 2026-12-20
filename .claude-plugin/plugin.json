@@ -1,0 +1,11 @@
+{
+  "name": "ecomaster",
+  "version": "0.1.0",
+  "displayName": "Ecomaster",
+  "license": "MIT",
+  "description": "Restaurant purchasing, deliveries, billing and business memory with your Ecomaster account permissions.",
+  "author": {
+    "name": "Ecomaster",
+    "email": "info@ecomaster.com.sa"
+  }
+}
